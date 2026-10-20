@@ -7,11 +7,8 @@ import {Version} from "@/vol_apps/version/version";
 import {Cm} from "@/vol_apps/cm/cm";
 import {Menu} from "@/vol_apps/menu/menu_legacy";
 import {Tile_app} from "@/vol_apps/tile/Tile_app";
-// import {Language} from "@/vol_apps/language/language";
-import "@/vol_apps/04_persist_atoms/migration.ts";
 import {Backup} from "@/vol_apps/backupDirectory/backup.tsx";
 import {SearchBar} from "@/vol_apps/search/search.tsx";
-// import {ThemeToggle} from "@/vol_apps/theme/theme3.tsx";
 
 export const App = () => {
     // useLogEventPath('click')
