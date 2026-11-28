@@ -1,6 +1,6 @@
 import {BgApp} from "@/vol_apps/bg/bg";
 import {CmOpen} from "@/vol_apps/cm/cm_open";
-import {DndFile} from "@/vol_apps/dndFile/dndFile";
+// import {DndFile} from "@/vol_apps/dndFile/dndFile";
 import {Theme} from "@/vol_apps/theme/theme";
 import {ToasterUi} from "@/vol_apps/toaster/toaster_ui";
 import {Version} from "@/vol_apps/version/version";
@@ -30,7 +30,7 @@ export const App = () => {
                 <SearchBar/>
             </div>
             <Tile_app/>
-            <DndFile/>
+            {/*<DndFile/>*/}
             <BgApp/>
         </>);
 };
